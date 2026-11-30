@@ -1,6 +1,6 @@
 Something 4 Nothing // NUS '26 Computer Engineering MSc // Internships: Huawei → A*STAR IAIC
 
-RhineDroid, ChatCatHat, UniXNU porting // Stay tuned for more original projects.
+RhineDroid, UniXNU porting, Quickshell, ChatCatHat & Lean 4 formal proofs // Stay tuned for more original projects.
 
 > Now it's time for vibecoding!
 
@@ -23,10 +23,11 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 | Project | About | Stack |
 | :--- | :--- | :--- |
 | [**RhineDroid**](https://github.com/IssacL04/RhineDroid) | An Android port of Rhine Music for browsing and playing local music on a 3D album shelf. | Kotlin · TypeScript · Filament / Vulkan · Media3 |
-| [**UniXNU-Pagani_SM8750**](https://github.com/IssacL04/UniXNU-Pagani_SM8750) | UniXNU / XNU port for the OnePlus 13T. Boots into the iPadOS UI; touch and other hardware support remain in progress. | Python · Shell · UEFI · XNU |
-| [**UniXNU-Pagani-Drivers**](https://github.com/IssacL04/UniXNU-Pagani-Drivers) | Drivers and kernel libraries for the OnePlus 13T port, covering boot, storage reads and display. | C++ · C · Python · ARM64 |
+| [**UniXNU-Pagani_SM8750**](https://github.com/IssacL04/UniXNU-Pagani_SM8750) | UniXNU / XNU port for the OnePlus 13T (SM8750). Boots iPadOS 17.7.11 with 8 cores, touch and Adreno 830 Metal presentation; USB and Wi-Fi bring-up in progress. | Python · Shell · UEFI · XNU |
+| [**UniXNU-Pagani-Drivers**](https://github.com/IssacL04/UniXNU-Pagani-Drivers) | Drivers and kernel libraries for the OnePlus 13T port, covering boot, UFS storage, display, touch, Adreno 830 GPU/Metal and I/O bring-up. | C++ · C · Objective-C++ · ARM64 |
 | [**ChatCatHat**](https://github.com/IssacL04/ChatCatHat) | A privacy-calling service with number mapping, an operations dashboard and an Android SIP client. | Node.js · Asterisk · SQLite · Kotlin |
-| [**Quickshell_Enc3l**](https://github.com/IssacL04/Quickshell_Enc3l) | My independently maintained Material-style desktop shell for Niri, based on Clavis Shell. | QML · Qt 6 · C++ · Quickshell |
+| [**Quickshell_Enc3l**](https://github.com/IssacL04/Quickshell_Enc3l) | My independently maintained Material-style desktop shell for Niri (`v1.0.0-Arcturus`), based on Clavis Shell. | QML · Qt 6 · C++ · Quickshell |
+| [**goldbach-proofs**](https://github.com/IssacL04/goldbach-proofs) | Contributed 15 zero-`sorry` Lean 4 reference proof modules for `L-goldbach-chen-short-target-window` ([PR #6953](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/6953)). | Lean 4 · Mathlib · AI Agents |
 
 
 ## Star history
@@ -41,6 +42,8 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-526b93?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599c?style=flat-square&logo=cplusplus&logoColor=white)
+![QML](https://img.shields.io/badge/QML-44a51c?style=flat-square&logo=qt&logoColor=white)
+![Lean 4](https://img.shields.io/badge/Lean%204-3e5c9a?style=flat-square)
 ![Shell](https://img.shields.io/badge/Shell-466a38?style=flat-square&logo=gnubash&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-b74924?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
@@ -48,10 +51,15 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 ## Development environment & tools
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-202b36?style=flat-square&logo=ubuntu&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-202b36?style=flat-square&logo=archlinux&logoColor=white)
+![Niri / Wayland](https://img.shields.io/badge/Niri%20%2F%20Wayland-202b36?style=flat-square&logo=wayland&logoColor=white)
+![Qt 6](https://img.shields.io/badge/Qt%206-202b36?style=flat-square&logo=qt&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-202b36?style=flat-square&logo=androidstudio&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-202b36?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-202b36?style=flat-square&logo=sqlite&logoColor=white)
 ![Vulkan](https://img.shields.io/badge/Vulkan-202b36?style=flat-square&logo=vulkan&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-202b36?style=flat-square)
+![Antigravity](https://img.shields.io/badge/Antigravity-202b36?style=flat-square&logo=googlegemini&logoColor=white)
 
 ## Devices
 
@@ -71,6 +79,11 @@ Handhelds
 
 ![Cardputer](https://img.shields.io/badge/Cardputer-e7352c?style=flat-square&logo=espressif&logoColor=white)
 
-## AI coding activity (last 30 days)
+## AI coding activity
 
-[![Enc3l's Tokscale vitals: tokens, estimated cost, rank, active days, activity rate and intensity over the last 30 days](https://tokscale.ai/api/embed/IssacL04/svg?template=vitals&period=month&theme=dark&color=teal&tokens=full&cost=full&rank=total&sort=tokens)](https://tokscale.ai/u/IssacL04?period=month)
+<p>
+  <a href="https://tokscale.ai/u/IssacL04?period=month"><img width="42%" src="https://tokscale.ai/api/embed/IssacL04/svg?template=vitals&amp;period=month&amp;theme=dark&amp;color=teal&amp;tokens=full&amp;cost=full&amp;rank=total&amp;sort=tokens" alt="Enc3l's Tokscale vitals: tokens, estimated cost, rank, active days, activity rate and intensity over the last 30 days" /></a>
+  <a href="https://tokscale.ai/u/IssacL04"><img width="56%" src="https://tokscale.ai/api/embed/IssacL04/svg?template=graph&amp;period=all&amp;theme=dark&amp;color=teal&amp;tokens=compact&amp;cost=compact&amp;rank=position&amp;sort=tokens" alt="Enc3l's all-time Tokscale contribution graph: total tokens, estimated cost, rank and active days" /></a>
+</p>
+
+Tracked live via [Tokscale](https://tokscale.ai/u/IssacL04) across Codex & Antigravity.
