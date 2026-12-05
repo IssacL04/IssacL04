@@ -1,6 +1,6 @@
 Something 4 Nothing // NUS '26 Computer Engineering MSc // Internships: Huawei → A*STAR IAIC
 
-RhineDroid, UniXNU porting, Quickshell, ChatCatHat & Lean 4 formal proofs // Stay tuned for more original projects.
+Goldbach-Proofs maintainer, UniXNU porting, RhineDroid, Quickshell & ChatCatHat // Stay tuned for more original projects.
 
 > Now it's time for vibecoding!
 
@@ -22,12 +22,13 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 
 | Project | About | Stack |
 | :--- | :--- | :--- |
+| [**Goldbach-Proofs**](https://github.com/CGandGameEngineLearner/goldbach-proofs) | Collaborator on the open Lean 4 conjecture-proving platform: task UI & API ([PR #7927](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/7927)), [goldbach-web](https://github.com/Goldbach-Proofs/goldbach-web), and 15 zero-`sorry` reference proof modules ([PR #6953](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/6953)). | Lean 4 · Python · Mathlib · AI Agents |
+| [**GBPF-DepRebuild**](https://github.com/Goldbach-Proofs/GBPF-DepRebuild) | Experimental dependency-graph rebuild for Goldbach-Proofs: DAG-ready dispatch, cross-desk frontier assembly, shared `Defs` dictionaries and SHA-256 baseline promotion. | Lean 4 · Python · DAG · API |
 | [**RhineDroid**](https://github.com/IssacL04/RhineDroid) | An Android port of Rhine Music for browsing and playing local music on a 3D album shelf. | Kotlin · TypeScript · Filament / Vulkan · Media3 |
 | [**UniXNU-Pagani_SM8750**](https://github.com/IssacL04/UniXNU-Pagani_SM8750) | UniXNU / XNU port for the OnePlus 13T (SM8750). Boots iPadOS 17.7.11 with 8 cores, touch and Adreno 830 Metal presentation; USB and Wi-Fi bring-up in progress. | Python · Shell · UEFI · XNU |
 | [**UniXNU-Pagani-Drivers**](https://github.com/IssacL04/UniXNU-Pagani-Drivers) | Drivers and kernel libraries for the OnePlus 13T port, covering boot, UFS storage, display, touch, Adreno 830 GPU/Metal and I/O bring-up. | C++ · C · Objective-C++ · ARM64 |
-| [**ChatCatHat**](https://github.com/IssacL04/ChatCatHat) | A privacy-calling service with number mapping, an operations dashboard and an Android SIP client. | Node.js · Asterisk · SQLite · Kotlin |
 | [**Quickshell_Enc3l**](https://github.com/IssacL04/Quickshell_Enc3l) | My independently maintained Material-style desktop shell for Niri (`v1.0.0-Arcturus`), based on Clavis Shell. | QML · Qt 6 · C++ · Quickshell |
-| [**goldbach-proofs**](https://github.com/IssacL04/goldbach-proofs) | Contributed 15 zero-`sorry` Lean 4 reference proof modules for `L-goldbach-chen-short-target-window` ([PR #6953](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/6953)). | Lean 4 · Mathlib · AI Agents |
+| [**ChatCatHat**](https://github.com/IssacL04/ChatCatHat) | A privacy-calling service with number mapping, an operations dashboard and an Android SIP client. | Node.js · Asterisk · SQLite · Kotlin |
 
 
 ## Star history
