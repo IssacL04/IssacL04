@@ -14,7 +14,7 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 ## GitHub status
 
 <p>
-  <a href="https://github.com/IssacL04?tab=overview"><img width="59%" src="https://github-stats-extended.vercel.app/api?username=IssacL04&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=79e2bd&amp;icon_color=79e2bd&amp;text_color=c9d1d9&amp;hide_rank=false&amp;border_radius=12" alt="Enc3l's GitHub stats: stars, commits, PRs, issues and rank" /></a>
+  <a href="https://github.com/IssacL04?tab=overview"><img width="59%" src="https://github-stats-extended.vercel.app/api?username=IssacL04&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=79e2bd&amp;icon_color=79e2bd&amp;text_color=c9d1d9&amp;hide_rank=false&amp;border_radius=12&amp;include_all_commits=true&amp;count_private=true" alt="Enc3l's GitHub stats: stars, commits, PRs, issues and rank" /></a>
   <a href="https://github.com/IssacL04?tab=repositories"><img width="39%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=IssacL04&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=79e2bd&amp;text_color=c9d1d9&amp;border_radius=12" alt="Enc3l's most used languages" /></a>
 </p>
 
