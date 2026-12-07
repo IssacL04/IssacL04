@@ -10,12 +10,23 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 [![RedNote](https://img.shields.io/badge/RedNote-ff2442?style=flat-square&logo=xiaohongshu&logoColor=white)](https://xhslink.cn/o/AUJJ1rB9kKv)
 [![Coolapk](https://img.shields.io/badge/Coolapk-159447?style=flat-square&logo=android&logoColor=white)](https://www.coolapk.com/u/4112911)
 [![SSPAI](https://img.shields.io/badge/SSPAI-d71a1b?style=flat-square&logo=rss&logoColor=white)](https://sspai.com/u/uq2lx7dj/updates)
+[![ghfind score badge](https://ghfind.com/api/badge/IssacL04)](https://ghfind.com/en/u/IssacL04)
 
 ## GitHub status
 
 <p>
   <a href="https://github.com/IssacL04?tab=overview"><img width="59%" src="https://github-stats-extended.vercel.app/api?username=IssacL04&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=79e2bd&amp;icon_color=79e2bd&amp;text_color=c9d1d9&amp;hide_rank=false&amp;border_radius=12&amp;include_all_commits=true&amp;count_private=true&amp;v=20261207-2" alt="Enc3l's GitHub stats: stars, commits, PRs, issues and rank" /></a>
   <a href="https://github.com/IssacL04?tab=repositories"><img width="39%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=IssacL04&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=79e2bd&amp;text_color=c9d1d9&amp;border_radius=12" alt="Enc3l's most used languages" /></a>
+</p>
+
+<p>
+  <a href="https://ghfind.com/en/u/IssacL04">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/IssacL04?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://ghfind.com/api/card/IssacL04?theme=light" />
+      <img width="59%" src="https://ghfind.com/api/card/IssacL04?theme=dark" alt="Enc3l's ghfind developer rating card" />
+    </picture>
+  </a>
 </p>
 
 ## 2026 · Featured projects
