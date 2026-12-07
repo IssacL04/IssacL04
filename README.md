@@ -44,7 +44,7 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 
 ## Star history
 
-[![Star history for RhineDroid, ChatCatHat and UniXNU-Pagani_SM8750](https://api.star-history.com/svg?repos=IssacL04/RhineDroid,IssacL04/ChatCatHat,IssacL04/UniXNU-Pagani_SM8750&type=Date&theme=dark)](https://www.star-history.com/#IssacL04/RhineDroid&IssacL04/ChatCatHat&IssacL04/UniXNU-Pagani_SM8750&Date)
+[![Star history for goldbach-proofs, RhineDroid, UniXNU-Pagani_SM8750, ChatCatHat and goldbach-web (log scale)](https://api.star-history.com/svg?repos=CGandGameEngineLearner/goldbach-proofs,IssacL04/RhineDroid,IssacL04/UniXNU-Pagani_SM8750,IssacL04/ChatCatHat,Goldbach-Proofs/goldbach-web&type=Date&theme=dark&logscale)](https://www.star-history.com/#CGandGameEngineLearner/goldbach-proofs&IssacL04/RhineDroid&IssacL04/UniXNU-Pagani_SM8750&IssacL04/ChatCatHat&Goldbach-Proofs/goldbach-web&Date&logscale)
 
 ## Languages
 
