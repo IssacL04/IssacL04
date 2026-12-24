@@ -15,7 +15,7 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 ## GitHub status
 
 <p>
-  <a href="https://github.com/IssacL04?tab=overview"><img width="59%" src="https://github-stats-extended.vercel.app/api?username=IssacL04&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=79e2bd&amp;icon_color=79e2bd&amp;text_color=c9d1d9&amp;hide_rank=false&amp;border_radius=12&amp;count_private=true&amp;role=OWNER,COLLABORATOR,ORGANIZATION_MEMBER&amp;v=20261224" alt="Enc3l's GitHub stats: stars, commits, PRs, issues and rank" /></a>
+  <a href="https://github.com/IssacL04?tab=overview"><img width="59%" src="https://github-stats-extended.vercel.app/api?username=IssacL04&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=79e2bd&amp;icon_color=79e2bd&amp;text_color=c9d1d9&amp;hide_rank=false&amp;border_radius=12&amp;count_private=true&amp;role=OWNER,COLLABORATOR,ORGANIZATION_MEMBER&amp;v=20261224-2" alt="Enc3l's GitHub stats: stars, commits, PRs, issues and rank" /></a>
   <a href="https://github.com/IssacL04?tab=repositories"><img width="39%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=IssacL04&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=79e2bd&amp;text_color=c9d1d9&amp;border_radius=12" alt="Enc3l's most used languages" /></a>
 </p>
 
@@ -33,7 +33,7 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 
 | Project | About | Stack |
 | :--- | :--- | :--- |
-| [**Goldbach-Proofs**](https://github.com/CGandGameEngineLearner/goldbach-proofs) | Maintainer on the open Lean 4 conjecture-proving platform: task UI & API ([PR #7927](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/7927)) and 15 zero-`sorry` reference proof modules ([PR #6953](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/6953)). | Lean 4 · Python · Mathlib · AI Agents |
+| [**Goldbach-Proofs**](https://github.com/CGandGameEngineLearner/goldbach-proofs) | Maintainer on the open Lean 4 conjecture-proving platform: PR triage & repository governance, task UI & API ([PR #7927](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/7927)), and ecosystem backend/CLI maintenance. | Lean 4 · Python · Mathlib · AI Agents |
 | [**goldbach-web**](https://github.com/Goldbach-Proofs/goldbach-web) | Release & backend maintainer for Goldbach-Proofs web runtime & proof-graph platform: shipped cross-desk dependency overlay v2, DAG-ready dispatch, CI v4 reconciler, PostgreSQL pooled/three-DB backend, ProofMesh receiver, impact scoring & wallet/ranking engine, OAuth failover & self-hosted KaTeX ([PR #36](https://github.com/Goldbach-Proofs/goldbach-web/pull/36), [PR #283](https://github.com/Goldbach-Proofs/goldbach-web/pull/283), [PR #379](https://github.com/Goldbach-Proofs/goldbach-web/pull/379), [PR #421](https://github.com/Goldbach-Proofs/goldbach-web/pull/421), [PR #423](https://github.com/Goldbach-Proofs/goldbach-web/pull/423); built on [GBPF-DepRebuild](https://github.com/Goldbach-Proofs/GBPF-DepRebuild); also [goldbach-proofs-cli #5](https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/5)). | Python · PostgreSQL · Lean 4 · KaTeX |
 | [**RhineDroid**](https://github.com/IssacL04/RhineDroid) | An Android port of Rhine Music for browsing and playing local music on a 3D album shelf. | Kotlin · TypeScript · Filament / Vulkan · Media3 |
 | [**UniXNU-Pagani_SM8750**](https://github.com/IssacL04/UniXNU-Pagani_SM8750) | UniXNU / XNU port for the OnePlus 13T (SM8750). Boots iPadOS 17.7.11 with 8 cores, touch, Adreno 830 Metal presentation and USBMux enumeration ([`ipados17-io13-verified`](https://github.com/IssacL04/UniXNU-Pagani_SM8750/tree/ipados17-io13-verified)); iOS 18.7.11 ([`ios18-22h384`](https://github.com/IssacL04/UniXNU-Pagani_SM8750/tree/ios18-22h384)) & Wi-Fi bring-up in progress. | Python · Shell · UEFI · XNU |
@@ -69,6 +69,7 @@ Read my articles on Coolapk & SSPAI; follow my dev updates on Coolapk & RedNote.
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-202b36?style=flat-square&logo=androidstudio&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-202b36?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-202b36?style=flat-square&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-202b36?style=flat-square&logo=postgresql&logoColor=white)
 ![Vulkan](https://img.shields.io/badge/Vulkan-202b36?style=flat-square&logo=vulkan&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-202b36?style=flat-square)
 ![Antigravity](https://img.shields.io/badge/Antigravity-202b36?style=flat-square&logo=googlegemini&logoColor=white)
